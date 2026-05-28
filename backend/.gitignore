@@ -1,0 +1,6 @@
+__pycache__/
+model/*.h5
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
